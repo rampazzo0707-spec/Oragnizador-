@@ -1,0 +1,33 @@
+/* Páginas de uma coluna: login e início */
+main.estreito {
+  display: block;
+  max-width: 420px;
+  padding-top: 10vh;
+}
+main.estreito h1 { margin-bottom: 18px; text-align: center; }
+
+.campo-senha { position: relative; }
+.campo-senha input { padding-right: 46px; }
+.olho {
+  position: absolute;
+  right: 4px;
+  top: 3px;
+  background: transparent;
+  border: 0;
+  color: var(--tinta-suave);
+  padding: 9px;
+  line-height: 0;
+  border-radius: 6px;
+}
+.olho:hover { color: var(--tinta); }
+
+.aviso { margin: 14px 0 0; font-size: .92rem; }
+.aviso.erro { color: var(--erro); }
+.aviso.ok { color: var(--ok); }
+
+.secundario {
+  background: transparent;
+  color: var(--tinta);
+  border-color: var(--linha);
+}
+.secundario:hover { border-color: var(--tinta-suave); }

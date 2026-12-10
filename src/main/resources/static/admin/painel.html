@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarefas (admin)</title>
+<link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+<main>
+  <h1>Tarefas (admin)</h1>
+
+  <section>
+    <h2>Nova tarefa</h2>
+    <label for="titulo">Título</label>
+    <input id="titulo" type="text" maxlength="120">
+
+    <label for="descricao">Descrição (opcional)</label>
+    <textarea id="descricao" rows="3" maxlength="1000"></textarea>
+
+    <label for="prazo">Prazo (opcional)</label>
+    <input id="prazo" type="date">
+
+    <button id="criar" class="principal" type="button">Criar tarefa</button>
+    <p id="mensagem" role="status" aria-live="polite"></p>
+  </section>
+
+  <section>
+    <h2>Tarefas cadastradas</h2>
+    <ul id="lista"></ul>
+    <p id="vazio" class="vazio">Nenhuma tarefa ainda. Crie a primeira no formulário ao lado.</p>
+  </section>
+
+  <p><a href="/">Voltar ao início</a></p>
+</main>
+<script src="/admin/js/painel.js"></script>
+</body>
+</html>

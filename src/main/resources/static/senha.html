@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trocar senha | Organizador</title>
+<link rel="stylesheet" href="/css/estilo.css">
+<link rel="stylesheet" href="/css/simples.css">
+</head>
+<body>
+<main class="estreito">
+  <h1>Organizador</h1>
+  <section>
+    <h2>Trocar senha</h2>
+    <form id="formulario">
+      <label for="atual">Senha atual</label>
+      <div class="campo-senha">
+        <input id="atual" type="password" autocomplete="current-password" maxlength="128" required>
+        <button class="olho" type="button" data-alvo="atual" aria-label="Mostrar senha" aria-pressed="false"></button>
+      </div>
+
+      <label for="nova">Nova senha</label>
+      <div class="campo-senha">
+        <input id="nova" type="password" autocomplete="new-password" maxlength="128" required>
+        <button class="olho" type="button" data-alvo="nova" aria-label="Mostrar senha" aria-pressed="false"></button>
+      </div>
+      <p class="detalhe">Mínimo de 10 caracteres, com letras e números.</p>
+
+      <label for="confirmacao">Confirmar nova senha</label>
+      <div class="campo-senha">
+        <input id="confirmacao" type="password" autocomplete="new-password" maxlength="128" required>
+        <button class="olho" type="button" data-alvo="confirmacao" aria-label="Mostrar senha" aria-pressed="false"></button>
+      </div>
+
+      <button id="trocar" class="principal" type="submit">Trocar senha</button>
+      <p id="mensagem" class="aviso" role="status" aria-live="polite"></p>
+    </form>
+    <p><a href="/">Voltar ao início</a></p>
+  </section>
+</main>
+<script src="/js/senha.js"></script>
+</body>
+</html>
